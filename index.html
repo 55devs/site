@@ -1,255 +1,107 @@
 <!DOCTYPE html>
-<html class="dark" lang="pt-BR">
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>55Devs — Soluções inteligentes sob medida</title>
-  <meta name="description" content="55Devs — Software House focada em soluções sob medida, microsserviços e integração de IA.">
-  <meta name="theme-color" content="#131313">
-  <meta name="color-scheme" content="dark">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>55devs | Consultoria em tecnologia e software sob medida</title>
+  <meta name="description" content="Consultoria em tecnologia para empresas: diagnóstico de sistemas e custos, arquitetura, integração de sistemas, migração para a nuvem e software sob medida.">
   <link rel="canonical" href="https://55devs.tech/">
-
+  <link rel="alternate" hreflang="pt" href="https://55devs.tech/">
+  <link rel="alternate" hreflang="en" href="https://55devs.tech/en/">
+  <link rel="alternate" hreflang="es" href="https://55devs.tech/es/">
+  <link rel="alternate" hreflang="x-default" href="https://55devs.tech/">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0e0f10">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="55devs">
+  <meta property="og:title" content="55devs | Consultoria em tecnologia e software sob medida">
+  <meta property="og:description" content="Consultoria em tecnologia para empresas: diagnóstico de sistemas e custos, arquitetura, integração de sistemas, migração para a nuvem e software sob medida.">
   <meta property="og:url" content="https://55devs.tech/">
-  <meta property="og:title" content="55Devs — Soluções inteligentes sob medida">
-  <meta property="og:description" content="Software House focada em soluções sob medida, microsserviços e integração de IA.">
   <meta property="og:image" content="https://55devs.tech/assets/garden-notes.jpg">
   <meta property="og:locale" content="pt_BR">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="55Devs — Soluções inteligentes sob medida">
-  <meta name="twitter:description" content="Software House focada em soluções sob medida, microsserviços e integração de IA.">
-
-  <link rel="icon" type="image/png" href="assets/fav.png">
-  <link rel="apple-touch-icon" href="assets/fav.png">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@500&display=swap">
-  </noscript>
-
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: "class",
-      theme: {
-        extend: {
-          colors: {
-            "on-surface": "#e5e2e1",
-            "surface-container-high": "#2a2a29",
-            "surface-dim": "#131313",
-            "surface-tint": "#8ed0e8",
-            "secondary-container": "#474746",
-            error: "#ffb4ab",
-            "surface-container": "#20201f",
-            "on-error-container": "#ffdad6",
-            "on-secondary": "#303030",
-            "primary-container": "#a4e6ff",
-            "on-primary-container": "#1f697e",
-            outline: "#899296",
-            "on-background": "#e5e2e1",
-            "on-tertiary-container": "#626060",
-            "surface-bright": "#393939",
-            "surface-container-low": "#1c1b1b",
-            secondary: "#c8c6c5",
-            surface: "#131313",
-            "outline-variant": "rgba(255, 255, 255, 0.1)",
-            "tertiary-container": "#dfdcdb",
-            "glass-bg": "rgba(18, 18, 18, 0.8)",
-            "inverse-surface": "#e5e2e1",
-            "inverse-primary": "#1b667c",
-            primary: "#f1faff",
-            background: "#131313",
-            "on-surface-variant": "#bfc8cc",
-            "glow-accent": "rgba(164, 230, 255, 0.3)",
-            "on-primary": "#003543",
-            "surface-container-highest": "#353534",
-            "surface-container-lowest": "#0e0e0e"
-          },
-          borderRadius: {
-            DEFAULT: "0.125rem",
-            lg: "0.25rem",
-            xl: "0.5rem",
-            full: "0.75rem"
-          },
-          spacing: {
-            unit: "8px",
-            "stack-lg": "32px",
-            "margin-desktop": "64px",
-            "stack-md": "16px",
-            "margin-mobile": "20px",
-            "stack-sm": "8px",
-            gutter: "24px",
-            "container-max": "1280px"
-          },
-          fontFamily: {
-            "body-lg": ["Inter", "sans-serif"],
-            "label-sm": ["JetBrains Mono", "monospace"],
-            "headline-md": ["Inter", "sans-serif"],
-            "headline-lg": ["Inter", "sans-serif"],
-            "body-md": ["Inter", "sans-serif"],
-            "label-md": ["JetBrains Mono", "monospace"],
-            display: ["Inter", "sans-serif"]
-          },
-          fontSize: {
-            "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
-            "label-sm": ["12px", { lineHeight: "16px", letterSpacing: "0.05em", fontWeight: "500" }],
-            "headline-md": ["32px", { lineHeight: "40px", fontWeight: "600" }],
-            "headline-lg": ["48px", { lineHeight: "56px", letterSpacing: "-0.02em", fontWeight: "600" }],
-            "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
-            "label-md": ["14px", { lineHeight: "20px", letterSpacing: "0.02em", fontWeight: "500" }],
-            display: ["72px", { lineHeight: "80px", letterSpacing: "-0.04em", fontWeight: "700" }]
-          },
-          maxWidth: {
-            "container-max": "1280px"
-          }
-        }
-      }
-    };
-  </script>
-  <link rel="stylesheet" href="./css/custom.css">
+  <link rel="icon" type="image/png" href="./assets/fav.png">
+  <link rel="apple-touch-icon" href="./assets/fav.png">
+  <link rel="preload" href="./assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles/main.css?v=97752b1f">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"55devs","url":"https://55devs.tech","email":"contact@55devs.tech","description":"Consultoria em tecnologia para empresas: diagnóstico de sistemas e custos, arquitetura, integração de sistemas, migração para a nuvem e software sob medida.","knowsAbout":["Integração de sistemas e APIs","Migração para a nuvem","Modernização de sistemas legados","Software sob medida","IA aplicada a processos"]}</script>
 </head>
-<body class="selection:bg-primary-container selection:text-on-primary-container">
+<body>
+  <div class="grid-bg" aria-hidden="true"></div>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="shell site-header__in">
+      <a class="wordmark" href="./index.html">55devs</a>
+      <nav class="nav" aria-label="Principal">
+        <a class="nav__link" href="#process">Como trabalhamos</a>
+        <a class="nav__link" href="#services">Serviços</a>
+        <a class="nav__link" href="#contact">Contato</a>
+        <span class="lang" role="group" aria-label="Idioma"><a class="lang__opt" href="./index.html" hreflang="pt" lang="pt" aria-current="true">PT</a><a class="lang__opt" href="./en/index.html" hreflang="en" lang="en">EN</a><a class="lang__opt" href="./es/index.html" hreflang="es" lang="es">ES</a></span>
+      </nav>
+    </div>
+  </header>
 
-<a href="#inicio" class="skip-link" data-i18n="a11y.skip">Ir para o conteúdo</a>
-
-<nav class="fixed top-0 w-full z-50 bg-glass-bg backdrop-blur-xl border-b border-outline-variant safe-top">
-  <div class="flex justify-between items-center px-margin-mobile md:px-margin-desktop h-16 md:h-20 max-w-container-max mx-auto gap-stack-md">
-    <a href="#inicio" class="flex items-center gap-stack-sm shrink-0">
-      <svg class="icon text-primary" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-        <path d="M8.5 6.5L3 12l5.5 5.5M15.5 6.5L21 12l-5.5 5.5M14 4l-4 16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span class="text-headline-md font-headline-md font-bold tracking-tight text-on-surface">55Devs</span>
-    </a>
-
-    <div class="hidden md:flex items-center gap-stack-lg">
-      <a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#inicio" data-i18n="nav.home">Início</a>
-      <a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#case-studies" data-i18n="nav.projects">Projetos</a>
-      <a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#equipe" data-i18n="nav.team">Equipe</a>
-      <a class="text-label-md font-label-md text-on-surface-variant hover:text-on-surface transition-colors" href="#contact" data-i18n="nav.contact">Contato</a>
-      <div class="lang-switcher flex items-center gap-1 border-l border-outline-variant pl-stack-md ml-1" role="group" data-i18n-attr="aria-label:a11y.langGroup" aria-label="Idioma">
-        <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="hero__title">Consultoria em tecnologia, do diagnóstico à entrega.</h1>
+      <p class="hero__body">A 55devs avalia os sistemas e processos da sua empresa, define o caminho e ajuda a implementar: integração de sistemas, migração para a nuvem e software sob medida.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Agendar um diagnóstico</a>
+        <a class="btn btn--quiet" href="#process">Ver como trabalhamos</a>
       </div>
+    </section>
+
+    <section id="process" class="block shell" aria-labelledby="process-title">
+      <h2 id="process-title" class="block__title">Como trabalhamos</h2>
+      <ol class="steps">
+        <li class="step"><span class="step__n" aria-hidden="true">1</span><div><h3 class="step__name">Diagnóstico</h3><p>Avaliamos sistemas, processos, infraestrutura e custos para identificar gargalos e riscos. O resultado é um retrato claro de onde a empresa está e do que vale mudar primeiro.</p></div></li>
+        <li class="step"><span class="step__n" aria-hidden="true">2</span><div><h3 class="step__name">Planejamento e arquitetura</h3><p>Definimos o roteiro, escolhemos as ferramentas e desenhamos a solução, com prioridades ordenadas por impacto e custo.</p></div></li>
+        <li class="step"><span class="step__n" aria-hidden="true">3</span><div><h3 class="step__name">Execução e apoio</h3><p>Implementamos as mudanças junto com a sua equipe: integração entre sistemas, migração para a nuvem, desenvolvimento sob medida e treinamento.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="services" class="block shell" aria-labelledby="services-title">
+      <h2 id="services-title" class="block__title">Serviços</h2>
+      <dl class="rows">
+        <div class="row"><dt>Integração de sistemas e APIs</dt><dd>Conectamos ERPs, CRMs, sistemas legados e serviços em nuvem para que os dados circulem sem digitação manual.</dd></div>
+        <div class="row"><dt>Migração para a nuvem</dt><dd>Planejamos e executamos a mudança para AWS ou Azure, com foco em custo, segurança e continuidade.</dd></div>
+        <div class="row"><dt>Modernização de sistemas legados</dt><dd>Evoluímos sistemas antigos aos poucos, sem parar a operação.</dd></div>
+        <div class="row"><dt>Software sob medida</dt><dd>Aplicações web, mobile e backend desenhadas para o processo da sua empresa.</dd></div>
+        <div class="row"><dt>IA aplicada a processos</dt><dd>Integramos inteligência artificial onde ela reduz trabalho repetitivo.</dd></div>
+      </dl>
+    </section>
+
+
+    <section id="clients" class="block shell" aria-labelledby="clients-title">
+      <h2 id="clients-title" class="block__title">Clientes</h2>
+      <dl class="rows">
+        <div class="row"><dt>Madonna Mia</dt><dd>Cliente de consultoria em tecnologia da 55devs desde abril de 2026.</dd></div>
+      </dl>
+    </section>
+
+    <section id="experience" class="block shell" aria-labelledby="experience-title">
+      <h2 id="experience-title" class="block__title">Experiência</h2>
+      <p class="lead">A 55devs nasce de mais de 7 anos de experiência em microsserviços, sistemas orientados a eventos, integração com sistemas legados e IA. É uma experiência construída em projetos de consultorias globais como CI&amp;T e Globant, para empresas como AB InBev, Nestlé, Warner Bros. Games, DHL Express, Banco Mercedes-Benz e Suzano.</p>
+    </section>
+
+
+    <section id="contact" class="block shell" aria-labelledby="contact-title">
+      <h2 id="contact-title" class="contact__title">Conte o que sua empresa precisa resolver.</h2>
+      <p class="contact__body">Respondemos por e-mail para marcar uma conversa de diagnóstico.</p>
+      <a class="contact__email" href="mailto:contact@55devs.tech">contact@55devs.tech</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__in">
+      <p>&copy; 2026 55devs. Consultoria em tecnologia e software sob medida.</p>
+      <nav class="site-footer__links" aria-label="Footer">
+        <a href="#process">Como trabalhamos</a>
+        <a href="#services">Serviços</a>
+        <a href="#clients">Clientes</a>
+        <a href="#contact">Contato</a>
+      </nav>
     </div>
-
-    <div class="flex items-center gap-stack-sm md:hidden">
-      <div class="lang-switcher flex items-center gap-1" role="group" data-i18n-attr="aria-label:a11y.langGroup" aria-label="Idioma">
-        <button type="button" class="lang-btn" data-lang="pt" aria-pressed="true">PT</button>
-        <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-        <button type="button" class="lang-btn" data-lang="es" aria-pressed="false">ES</button>
-      </div>
-      <button type="button" class="text-on-surface p-2 -mr-2" id="mobileMenuBtn" data-i18n-attr="aria-label:a11y.menuOpen" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
-        <svg class="icon icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-        </svg>
-        <svg class="icon icon-close hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-          <path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
-        </svg>
-      </button>
-    </div>
-  </div>
-
-  <div id="mobileMenu" class="hidden md:hidden border-t border-outline-variant bg-glass-bg px-margin-mobile py-stack-md flex flex-col gap-stack-md">
-    <a class="text-label-md font-label-md text-on-surface py-1" href="#inicio" data-i18n="nav.home">Início</a>
-    <a class="text-label-md font-label-md text-on-surface py-1" href="#case-studies" data-i18n="nav.projects">Projetos</a>
-    <a class="text-label-md font-label-md text-on-surface py-1" href="#equipe" data-i18n="nav.team">Equipe</a>
-    <a class="text-label-md font-label-md text-primary py-1" href="#contact" data-i18n="nav.contact">Contato</a>
-  </div>
-</nav>
-
-<main class="pt-16 md:pt-20">
-  <section id="inicio" class="scroll-mt-16 md:scroll-mt-20 relative min-h-[min(80vh,720px)] flex flex-col items-center justify-center text-center px-margin-mobile hero-glow overflow-hidden">
-    <div class="max-w-4xl mx-auto space-y-stack-lg reveal">
-      <h1 class="text-[clamp(2rem,6vw,4.5rem)] md:text-display font-display leading-[1.1] font-bold text-glow">
-        <span data-i18n="hero.titleLine1">Construímos o amanhã</span><br>
-        <span class="text-on-surface-variant font-light" data-i18n="hero.titleLine2">de maneira inteligente.</span>
-      </h1>
-      <p class="text-body-lg font-body-lg text-on-surface-variant max-w-2xl mx-auto leading-relaxed text-balance" data-i18n="hero.subtitle">
-        Somos uma Software House focada em soluções sob medida para o seu projeto.
-      </p>
-      <div class="pt-stack-lg flex flex-col sm:flex-row gap-stack-md justify-center items-center">
-        <a href="#contact" class="w-full sm:w-auto bg-primary text-on-primary px-8 py-3.5 md:py-4 text-label-md font-label-md uppercase tracking-wider rounded-lg hover:scale-105 active:scale-95 transition-transform text-center" data-i18n="hero.ctaContact">Fale conosco</a>
-        <a href="#case-studies" class="w-full sm:w-auto border border-outline-variant text-on-surface px-8 py-3.5 md:py-4 text-label-md font-label-md uppercase tracking-wider rounded-lg hover:bg-white/5 transition-colors text-center" data-i18n="hero.ctaProjects">Ver projetos</a>
-      </div>
-    </div>
-    <div class="absolute -bottom-20 left-1/2 -translate-x-1/2 w-full max-w-6xl aspect-[21/9] bg-gradient-to-t from-primary/5 to-transparent rounded-full blur-[120px] pointer-events-none" aria-hidden="true"></div>
-  </section>
-
-  <section class="scroll-mt-16 md:scroll-mt-20 py-stack-lg md:py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="case-studies">
-    <div class="max-w-2xl mx-auto text-center space-y-stack-md mb-10 md:mb-12 reveal">
-      <span class="text-label-md font-label-md text-primary uppercase tracking-widest" data-i18n="projects.label">Projetos</span>
-      <h2 class="text-3xl md:text-headline-lg font-headline-lg text-on-surface text-balance" data-i18n="projects.title">Foco no que importa.</h2>
-      <p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed text-balance" data-i18n="projects.subtitle">
-        Desenhamos soluções digitais sob medida para o seu projeto.
-      </p>
-    </div>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md md:gap-gutter max-w-4xl mx-auto reveal">
-      <article class="project-card group">
-        <picture>
-          <source type="image/webp" srcset="assets/garden-notes.webp">
-          <img alt="Garden Notes" width="800" height="500" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-70" src="assets/garden-notes.jpg">
-        </picture>
-        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
-        <div class="absolute bottom-0 left-0 w-full p-stack-md flex flex-col gap-1.5 translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
-          <div class="flex flex-wrap gap-1.5 justify-center md:justify-start">
-            <span class="px-2.5 py-0.5 bg-primary/10 border border-primary/20 text-primary text-label-sm font-label-sm rounded-full">IoT</span>
-            <span class="px-2.5 py-0.5 bg-primary/10 border border-primary/20 text-primary text-label-sm font-label-sm rounded-full">Mobile</span>
-          </div>
-          <h3 class="text-xl md:text-2xl font-headline-md text-primary">Garden Notes</h3>
-          <p class="text-body-md font-body-md text-on-surface-variant line-clamp-2" data-i18n="projects.gardenDesc">Solução de gerenciamento para jardins de alto padrão.</p>
-        </div>
-      </article>
-
-      <article class="project-card group">
-        <picture>
-          <source type="image/webp" srcset="assets/sentinel-ai.webp">
-          <img alt="AssocIA" width="800" height="500" loading="lazy" decoding="async" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-60" src="assets/sentinel-ai.jpg">
-        </picture>
-        <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-80"></div>
-        <div class="absolute bottom-0 left-0 w-full p-stack-md flex flex-col gap-1.5 translate-y-2 group-hover:translate-y-0 transition-transform duration-500">
-          <div class="flex flex-wrap gap-1.5 justify-center md:justify-start">
-            <span class="px-2.5 py-0.5 bg-primary/10 border border-primary/20 text-primary text-label-sm font-label-sm rounded-full">AI/ML</span>
-            <span class="px-2.5 py-0.5 bg-primary/10 border border-primary/20 text-primary text-label-sm font-label-sm rounded-full" data-i18n="projects.assocTag2">Infra / Administração</span>
-          </div>
-          <h3 class="text-xl md:text-2xl font-headline-md text-primary">AssocIA</h3>
-          <p class="text-body-md font-body-md text-on-surface-variant line-clamp-2" data-i18n="projects.assocDesc">Software para gerenciamento de associações com módulos personalizados para cada setor.</p>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section id="equipe" class="scroll-mt-16 md:scroll-mt-20 py-stack-lg md:py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-outline-variant">
-    <div class="max-w-2xl mx-auto text-center space-y-stack-md reveal">
-      <span class="text-label-md font-label-md text-primary uppercase tracking-widest" data-i18n="team.label">Equipe</span>
-      <h2 class="text-3xl md:text-headline-lg font-headline-lg text-on-surface text-balance" data-i18n="team.title">Experiência que escala.</h2>
-      <p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed text-pretty" data-i18n="team.body">
-        Time com especialistas atuando há mais de 6 anos em microsserviços de alta performance, sistemas orientados a eventos e integração de IA. Com experiências em diversos times, em plataformas de grande escala para projetos alocados na Warner Bros., DHL Express, Banco Mercedes-Benz, Nestlé, ABInBev, Suzano, entre outros.
-      </p>
-    </div>
-  </section>
-
-  <section id="contact" class="scroll-mt-16 md:scroll-mt-20 py-stack-lg md:py-24 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto border-t border-outline-variant safe-bottom">
-    <div class="max-w-2xl mx-auto text-center space-y-stack-md reveal">
-      <span class="text-label-md font-label-md text-primary uppercase tracking-widest" data-i18n="contact.label">Contato</span>
-      <h2 class="text-3xl md:text-headline-lg font-headline-lg text-on-surface text-balance" data-i18n="contact.title">Vamos conversar sobre o seu projeto.</h2>
-      <p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed">
-        <span data-i18n="contact.body">Envie um e-mail para:</span>
-        <a href="mailto:contact@55devs.tech" class="inline-block text-label-md font-label-md text-primary hover:text-on-surface transition-colors break-all">contact@55devs.tech</a>
-      </p>
-    </div>
-  </section>
-</main>
-
-<footer class="bg-surface-container-lowest py-stack-lg border-t border-outline-variant">
-  <div class="flex flex-col md:flex-row justify-between items-center px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto gap-stack-md">
-    <p class="text-body-md font-body-md text-on-surface-variant text-center md:text-left" data-i18n="footer.copyright">© 2026 55Devs | Soluções digitais inteligentes sob medida.</p>
-  </div>
-</footer>
-
-<script src="./js/app.js" defer></script>
+  </footer>
 </body>
 </html>

@@ -1,16 +1,9 @@
 {
-  "name": "55devs-site",
+  "name": "55devs.tech",
+  "version": "2.0.0",
   "private": true,
+  "description": "Site of 55devs, technology consulting. Static HTML generated from JSON content, served by GitHub Pages from the branch.",
   "type": "module",
-  "scripts": {
-    "build:css": "tailwindcss -i ./css/input.css -o ./css/styles.css --minify",
-    "build:assets": "node ./scripts/build-assets.mjs",
-    "build": "npm run build:css && npm run build:assets",
-    "watch:css": "tailwindcss -i ./css/input.css -o ./css/styles.css --watch",
-    "serve": "npx --yes serve . -p 3000"
-  },
-  "devDependencies": {
-    "sharp": "^0.34.2",
-    "tailwindcss": "^3.4.17"
-  }
+  "engines": { "node": ">=18" },
+  "scripts": { "build": "node scripts/build.mjs", "serve": "npx --yes serve ." }
 }
