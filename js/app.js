@@ -28,7 +28,7 @@
       "contact.label": "Contato",
       "contact.title": "Vamos conversar sobre o seu projeto.",
       "contact.body": "Envie um e-mail para:",
-      "footer.copyright": "© 2026 55Devs | Soluções digitais inteligentes sob medida."
+      "footer.copyright": "© 2026 55devs | Soluções digitais inteligentes sob medida."
     },
     en: {
       "a11y.skip": "Skip to content",
@@ -56,7 +56,7 @@
       "contact.label": "Contact",
       "contact.title": "Let's talk about your project.",
       "contact.body": "Send an email to:",
-      "footer.copyright": "© 2026 55Devs | Smart tailor-made digital solutions."
+      "footer.copyright": "© 2026 55devs | Smart tailor-made digital solutions."
     },
     es: {
       "a11y.skip": "Ir al contenido",
@@ -84,7 +84,7 @@
       "contact.label": "Contacto",
       "contact.title": "Hablemos sobre tu proyecto.",
       "contact.body": "Envía un correo a:",
-      "footer.copyright": "© 2026 55Devs | Soluciones digitales inteligentes a medida."
+      "footer.copyright": "© 2026 55devs | Soluciones digitales inteligentes a medida."
     }
   };
 

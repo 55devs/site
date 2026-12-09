@@ -1,0 +1,86 @@
+{
+  "lang": "en",
+  "locale": "en_US",
+  "code": "en",
+  "meta": {
+    "title": "55devs | Technology consulting and custom software",
+    "description": "Technology consulting for companies: assessment of systems and costs, architecture, systems integration, cloud migration and custom software."
+  },
+  "nav": {
+    "process": "How we work",
+    "services": "Services",
+    "clients": "Clients",
+    "contact": "Contact",
+    "skip": "Skip to content",
+    "main": "Main",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "Technology consulting, from assessment to delivery.",
+    "body": "55devs assesses your company's systems and processes, defines the path and helps implement it: systems integration, cloud migration and custom software.",
+    "cta": "Book an assessment",
+    "cta2": "See how we work"
+  },
+  "process": {
+    "title": "How we work",
+    "steps": [
+      {
+        "name": "Assessment",
+        "body": "We review systems, processes, infrastructure and costs to find bottlenecks and risks. You get a clear picture of where the company stands and what is worth changing first."
+      },
+      {
+        "name": "Planning and architecture",
+        "body": "We define the roadmap, choose the tools and design the solution, with priorities ranked by impact and cost."
+      },
+      {
+        "name": "Execution and support",
+        "body": "We implement the changes together with your team: systems integration, cloud migration, custom development and training."
+      }
+    ]
+  },
+  "services": {
+    "title": "Services",
+    "items": [
+      {
+        "name": "Systems and API integration",
+        "body": "We connect ERPs, CRMs, legacy systems and cloud services so data flows without manual entry."
+      },
+      {
+        "name": "Cloud migration",
+        "body": "We plan and carry out the move to AWS or Azure, focused on cost, security and continuity."
+      },
+      {
+        "name": "Legacy system modernization",
+        "body": "We evolve older systems step by step, without stopping operations."
+      },
+      {
+        "name": "Custom software",
+        "body": "Web, mobile and backend applications designed around your company's process."
+      },
+      {
+        "name": "AI applied to processes",
+        "body": "We integrate artificial intelligence where it cuts repetitive work."
+      }
+    ]
+  },
+  "clients": {
+    "title": "Clients",
+    "items": [
+      {
+        "name": "Madonna Mia",
+        "body": "Technology consulting client of 55devs since April 2026."
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experience",
+    "body": "55devs builds on more than 7 years of experience in microservices, event-driven systems, legacy systems integration and AI. That experience comes from projects delivered through global consultancies such as CI&T and Globant, for companies including AB InBev, Nestlé, Warner Bros. Games, DHL Express, Banco Mercedes-Benz and Suzano."
+  },
+  "contact": {
+    "title": "Tell us what your company needs to solve.",
+    "body": "We reply by email to set up an assessment call."
+  },
+  "footer": "Technology consulting and custom software.",
+  "email": "contact@55devs.tech",
+  "url": "https://55devs.tech"
+}

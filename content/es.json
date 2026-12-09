@@ -1,0 +1,86 @@
+{
+  "lang": "es",
+  "locale": "es_ES",
+  "code": "es",
+  "meta": {
+    "title": "55devs | Consultoría tecnológica y software a medida",
+    "description": "Consultoría tecnológica para empresas: diagnóstico de sistemas y costos, arquitectura, integración de sistemas, migración a la nube y software a medida."
+  },
+  "nav": {
+    "process": "Cómo trabajamos",
+    "services": "Servicios",
+    "clients": "Clientes",
+    "contact": "Contacto",
+    "skip": "Ir al contenido",
+    "main": "Principal",
+    "language": "Idioma"
+  },
+  "hero": {
+    "title": "Consultoría tecnológica, del diagnóstico a la entrega.",
+    "body": "55devs evalúa los sistemas y procesos de su empresa, define el camino y ayuda a implementarlo: integración de sistemas, migración a la nube y software a medida.",
+    "cta": "Agendar un diagnóstico",
+    "cta2": "Ver cómo trabajamos"
+  },
+  "process": {
+    "title": "Cómo trabajamos",
+    "steps": [
+      {
+        "name": "Diagnóstico",
+        "body": "Evaluamos sistemas, procesos, infraestructura y costos para identificar cuellos de botella y riesgos. El resultado es una imagen clara de dónde está la empresa y qué conviene cambiar primero."
+      },
+      {
+        "name": "Planificación y arquitectura",
+        "body": "Definimos la hoja de ruta, elegimos las herramientas y diseñamos la solución, con prioridades ordenadas por impacto y costo."
+      },
+      {
+        "name": "Ejecución y acompañamiento",
+        "body": "Implementamos los cambios junto con su equipo: integración entre sistemas, migración a la nube, desarrollo a medida y capacitación."
+      }
+    ]
+  },
+  "services": {
+    "title": "Servicios",
+    "items": [
+      {
+        "name": "Integración de sistemas y APIs",
+        "body": "Conectamos ERPs, CRMs, sistemas heredados y servicios en la nube para que los datos circulen sin carga manual."
+      },
+      {
+        "name": "Migración a la nube",
+        "body": "Planificamos y ejecutamos el traslado a AWS o Azure, con foco en costo, seguridad y continuidad."
+      },
+      {
+        "name": "Modernización de sistemas heredados",
+        "body": "Evolucionamos sistemas antiguos de forma gradual, sin detener la operación."
+      },
+      {
+        "name": "Software a medida",
+        "body": "Aplicaciones web, móviles y backend diseñadas para el proceso de su empresa."
+      },
+      {
+        "name": "IA aplicada a procesos",
+        "body": "Integramos inteligencia artificial donde reduce el trabajo repetitivo."
+      }
+    ]
+  },
+  "clients": {
+    "title": "Clientes",
+    "items": [
+      {
+        "name": "Madonna Mia",
+        "body": "Cliente de consultoría tecnológica de 55devs desde abril de 2026."
+      }
+    ]
+  },
+  "experience": {
+    "title": "Experiencia",
+    "body": "55devs nace de más de 7 años de experiencia en microservicios, sistemas orientados a eventos, integración con sistemas heredados e IA. Es una experiencia construida en proyectos de consultoras globales como CI&T y Globant, para empresas como AB InBev, Nestlé, Warner Bros. Games, DHL Express, Banco Mercedes-Benz y Suzano."
+  },
+  "contact": {
+    "title": "Cuéntenos qué necesita resolver su empresa.",
+    "body": "Respondemos por correo para agendar una conversación de diagnóstico."
+  },
+  "footer": "Consultoría tecnológica y software a medida.",
+  "email": "contact@55devs.tech",
+  "url": "https://55devs.tech"
+}
