@@ -17,7 +17,7 @@
   },
   "hero": {
     "title": "Technology consulting, from assessment to delivery.",
-    "body": "55devs assesses your company's systems and processes, defines the path and helps implement it: systems integration, cloud migration and custom software.",
+    "body": "We assess your company's systems and processes, define the path and help implement it: systems creation and integration, migrations to serverless providers and custom software.",
     "cta": "Book an assessment",
     "cta2": "See how we work"
   },
@@ -73,7 +73,7 @@
       {
         "name": "Silvio Galvão",
         "url": "https://silviogalvao.com",
-        "body": "Technology consulting client of 55devs."
+        "body": "Digital presence and technical maintenance."
       }
     ]
   },

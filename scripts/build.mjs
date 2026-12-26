@@ -75,8 +75,8 @@ ${LANGS.map((c) => `  <link rel="alternate" hreflang="${c}" href="${urlOf(c)}">`
   <meta property="og:image" content="${SITE}/assets/garden-notes.jpg">
   <meta property="og:locale" content="${t.locale}">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" href="${root}assets/fav.png">
-  <link rel="apple-touch-icon" href="${root}assets/fav.png">
+  <link rel="icon" type="image/png" href="${root}public/media/55devs-logo.png">
+  <link rel="apple-touch-icon" href="${root}public/media/55devs-logo.png">
   <link rel="preload" href="${root}assets/fonts/roboto-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="${root}styles/main.css?v=${cssVersion}">
   <script type="application/ld+json">${JSON.stringify(structuredData(t))}</script>
@@ -86,7 +86,7 @@ ${LANGS.map((c) => `  <link rel="alternate" hreflang="${c}" href="${urlOf(c)}">`
   <a class="skip" href="#main">${esc(n.skip)}</a>
   <header class="site-header">
     <div class="shell site-header__in">
-      <a class="wordmark" href="${root}${dirOf(t.code)}index.html">55devs</a>
+      <a class="wordmark" href="${root}${dirOf(t.code)}index.html"><img src="${root}public/media/55devs-nome-horizontal.png" alt="55devs" width="1038" height="360"></a>
       <nav class="nav" aria-label="${esc(n.main)}">
         <a class="nav__link" href="#process">${esc(n.process)}</a>
         <a class="nav__link" href="#services">${esc(n.services)}</a>

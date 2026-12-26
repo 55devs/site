@@ -52,7 +52,9 @@ a { color: inherit; }
 
 /* Header */
 .site-header__in { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 5.5rem; }
-.wordmark { font: 600 1.25rem/1 var(--display); letter-spacing: -0.01em; text-decoration: none; padding-block: 0.5rem; }
+/* The logo file has 80px of empty margin around the 1038x360 artwork; the negative margin lines the name up with the text column. */
+.wordmark { flex: none; margin-left: -0.72rem; }
+.wordmark img { width: auto; height: 3.25rem; }
 .nav { display: flex; align-items: center; gap: 0.1rem; }
 .nav__link { padding: 0.65rem 0.6rem; color: var(--muted); text-decoration: none; font-size: var(--small); transition: color 200ms ease; }
 @media (hover: hover) { .nav__link:hover { color: var(--ink); } }
