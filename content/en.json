@@ -69,12 +69,17 @@
       {
         "name": "Madonna Mia",
         "body": "Technology consulting client of 55devs since April 2026."
+      },
+      {
+        "name": "Silvio Galvão",
+        "url": "https://silviogalvao.com",
+        "body": "Technology consulting client of 55devs."
       }
     ]
   },
   "experience": {
     "title": "Experience",
-    "body": "55devs builds on more than 7 years of experience in microservices, event-driven systems, legacy systems integration and AI. That experience comes from projects delivered through global consultancies such as CI&T and Globant, for companies including AB InBev, Nestlé, Warner Bros. Games, DHL Express, Banco Mercedes-Benz and Suzano."
+    "body": "55devs builds on more than 7 years of experience in microservices, event-driven systems, legacy systems integration and AI. That track record was built at global technology consultancies, on projects for large companies in the beverage, food, gaming, logistics, financial and pulp and paper industries."
   },
   "contact": {
     "title": "Tell us what your company needs to solve.",

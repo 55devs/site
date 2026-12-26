@@ -127,7 +127,7 @@ ${LANGS.map((c) => `  <link rel="alternate" hreflang="${c}" href="${urlOf(c)}">`
     <section id="clients" class="block shell" aria-labelledby="clients-title">
       <h2 id="clients-title" class="block__title">${esc(t.clients.title)}</h2>
       <dl class="rows">${list(t.clients.items, (c) => `
-        <div class="row"><dt>${esc(c.name)}</dt><dd>${esc(c.body)}</dd></div>`)}
+        <div class="row"><dt>${c.url ? `<a href="${esc(c.url)}" rel="noopener">${esc(c.name)}</a>` : esc(c.name)}</dt><dd>${esc(c.body)}</dd></div>`)}
       </dl>
     </section>
 

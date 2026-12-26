@@ -69,12 +69,17 @@
       {
         "name": "Madonna Mia",
         "body": "Cliente de consultoría tecnológica de 55devs desde abril de 2026."
+      },
+      {
+        "name": "Silvio Galvão",
+        "url": "https://silviogalvao.com",
+        "body": "Cliente de consultoría tecnológica de 55devs."
       }
     ]
   },
   "experience": {
     "title": "Experiencia",
-    "body": "55devs nace de más de 7 años de experiencia en microservicios, sistemas orientados a eventos, integración con sistemas heredados e IA. Es una experiencia construida en proyectos de consultoras globales como CI&T y Globant, para empresas como AB InBev, Nestlé, Warner Bros. Games, DHL Express, Banco Mercedes-Benz y Suzano."
+    "body": "55devs nace de más de 7 años de experiencia en microservicios, sistemas orientados a eventos, integración con sistemas heredados e IA. Esa trayectoria se construyó en consultoras globales de tecnología, en proyectos para grandes empresas de los sectores de bebidas, alimentos, videojuegos, logística, financiero y de celulosa y papel."
   },
   "contact": {
     "title": "Cuéntenos qué necesita resolver su empresa.",
